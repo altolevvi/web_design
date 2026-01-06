@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Pysanky</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <p class="breadcrumbs"><a href="gallery.html">Gallery</a> / Pysanky</p>
+
+    <section class="detail-hero">
+      <div>
+        <h1>Pysanky</h1>
+        <p class="intro">
+          Pysanky are traditional Ukrainian decorated eggs created through wax-resist techniques.
+          They combine precise geometry with symbolic motifs, forming a detailed visual code.
+        </p>
+        <p>
+          In Native Modern, pysanky represent system and discipline — ornament built through rules,
+          repetition and controlled contrast.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Czeslawa Grabowska, https://unsplash.com/photos/decorated-easter-eggs-are-in-a-basket-8A7AEpfPk4M -->
+        <img src="assets/pysanka2.jpg" alt="Traditional Ukrainian pysanky with intricate geometric ornament">
+      </div>
+    </section>
+
+    <section class="examples">
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+        <article class="example">
+          <!-- Image source: Unsplash, Marta Savelyeva, https://unsplash.com/photos/a-pile-of-painted-eggs-sitting-on-top-of-each-other-D0B2c7XHrg8  -->
+          <img src="assets/pysanka3.jpg" alt="Pysanky detail showing repeating geometric bands and symbols">
+          <div class="meta">
+            <h3>Geometric Bands</h3>
+            <p>Repetition and rhythm through line.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Tim Mossholder, https://unsplash.com/photos/a-bunch-of-colorful-easter-eggs-in-a-box-hmkkbJR9Br4 -->
+          <img src="assets/pysanka5.jpg" alt="Decorated egg with symbolic motifs and contrasting colours">
+          <div class="meta">
+            <h3>Symbolic Motifs</h3>
+            <p>Ornament that carries meaning.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Yuliia Kucherenko, https://unsplash.com/photos/a-wicker-basket-filled-with-painted-easter-eggs-Zo5f5IF4Nh4 -->
+          <img src="assets/pysanka4.jpg" alt="Modern interpretation of pysanky ornament in a simplified style">
+          <div class="meta">
+            <h3>Modern Rework</h3>
+            <p>Traditional code translated into new form.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner"><p>© Native Modern — Educational project</p></div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

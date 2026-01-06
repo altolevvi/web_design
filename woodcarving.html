@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Woodcarving</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <p class="breadcrumbs"><a href="gallery.html">Gallery</a> / Woodcarving</p>
+
+    <section class="detail-hero">
+      <div>
+        <h1>Woodcarving</h1>
+        <p class="intro">
+          Ukrainian woodcarving is built on rhythm and relief. Repeating cuts create pattern,
+          turning material into a tactile ornament system.
+        </p>
+        <p>
+          In Native Modern, woodcarving represents structure through texture — pattern that is not only seen,
+          but physically embedded into form.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Colin Watts, https://unsplash.com/photos/brown-wooden-board-0H3uUUTNrtI -->
+        <img src="assets/woodcarving2.jpg" alt="Wood carved ornament with repeating geometric pattern">
+      </div>
+    </section>
+
+    <section class="examples">
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+        <article class="example">
+          <!-- Image source: Unsplash, Arthur Bomfim, https://unsplash.com/photos/intricate-floral-carvings-on-a-textured-wall-7aW50DHl_AE -->
+          <img src="assets/woodcarving5.jpg" alt="Wood carving detail showing repeating carved lines">
+          <div class="meta">
+            <h3>Rhythm in Relief</h3>
+            <p>Repetition creating visual flow.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Yuri Oparin, https://unsplash.com/photos/a-wooden-carving-of-a-cross-on-a-wall-iXh7K5akP88 -->
+          <img src="assets/woodcarving3.jpg" alt="Carved wooden pattern with geometric shapes">
+          <div class="meta">
+            <h3>Geometric Cuts</h3>
+            <p>Structure through shape.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, jesus arango, https://unsplash.com/photos/a-close-up-view-of-a-decorative-tile-OI-h3gZKzFk -->
+          <img src="assets/woodcarving4.jpg" alt="Contemporary wood object inspired by folk carving">
+          <div class="meta">
+            <h3>Contemporary Object</h3>
+            <p>Heritage expressed in modern design.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner"><p>© Native Modern — Educational project</p></div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

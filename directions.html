@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Directions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Native Modern home">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">
+      Menu
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="directions.html" aria-current="page">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <h1>Directions</h1>
+    <p class="intro">
+      Four core directions shape the concept of <strong>Native Modern</strong>.
+      Each section connects a Ukrainian cultural origin with a modernist transformation —
+      using form, colour, symbol and composition as a shared visual language.
+    </p>
+
+    <!-- 1 -->
+    <section class="dir-block">
+      <div class="dir-text">
+        <h2>Folk Traditions</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <p>
+          Petrykivka painting, embroidery motifs, pysanky, ceramics and woodcarving form Ukraine’s visual base.
+          Folk art carries meaning through repetition, colour systems and symbolic ornament.
+        </p>
+        <p class="dir-note">
+          Focus: ornament → rhythm → cultural code
+        </p>
+      </div>
+
+      <div class="dir-visual" aria-hidden="true">
+        <div class="geo geo-a">
+          <span class="sq blue"></span>
+          <span class="sq red"></span>
+          <span class="sq yellow"></span>
+          <span class="line black"></span>
+          <span class="dot ink"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="dir-block dir-reverse">
+      <div class="dir-text">
+        <h2>Ukrainian Avant-Garde</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <p>
+          Early twentieth-century artists turned folk geometry into radical abstraction.
+          Ukrainian modernism contributed to international movements by reducing visual language into structure,
+          contrast and form.
+        </p>
+        <p class="dir-note">
+          Focus: geometry → abstraction → new rules
+        </p>
+      </div>
+
+      <div class="dir-visual" aria-hidden="true">
+        <div class="geo geo-b">
+          <span class="tri red"></span>
+          <span class="bar blue"></span>
+          <span class="bar black"></span>
+          <span class="sq yellow"></span>
+          <span class="dot red"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 -->
+    <section class="dir-block">
+      <div class="dir-text">
+        <h2>Boichukism</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <p>
+          Boichukism combined Byzantine icon traditions with folk ornament and monumental composition.
+          It aimed for clarity, symbolism and a distinctly Ukrainian modern identity.
+        </p>
+        <p class="dir-note">
+          Focus: monumentality → synthesis → identity
+        </p>
+      </div>
+
+      <div class="dir-visual" aria-hidden="true">
+        <div class="geo geo-c">
+          <span class="frame"></span>
+          <span class="bar red"></span>
+          <span class="bar blue"></span>
+          <span class="sq ink"></span>
+          <span class="dot yellow"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 -->
+    <section class="dir-block dir-reverse">
+      <div class="dir-text">
+        <h2>Maria Prymachenko</h2>
+        <div class="rule" aria-hidden="true"></div>
+        <p>
+          Prymachenko’s imaginative decorative style continues folk storytelling in modern form.
+          Bold colour, simplified shapes and symbolic figures turn tradition into a recognisable visual signature.
+        </p>
+        <p class="dir-note">
+          Focus: symbol → narrative → contemporary legacy
+        </p>
+      </div>
+
+      <div class="dir-visual" aria-hidden="true">
+        <div class="geo geo-d">
+          <span class="circle blue"></span>
+          <span class="circle red"></span>
+          <span class="sq yellow"></span>
+          <span class="line black"></span>
+          <span class="dash"></span>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© Native Modern — Educational project.</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+</script>
+
+</body>
+</html>
+
+

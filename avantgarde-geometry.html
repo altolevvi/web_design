@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Avant-Garde Geometry</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button"
+      aria-controls="site-nav"
+      aria-expanded="false">
+      Menu
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+
+    <p class="breadcrumbs">
+      <a href="gallery.html">Gallery</a> / Geometry · Avant-Garde
+    </p>
+
+    <!-- HERO -->
+    <section class="detail-hero">
+
+      <div>
+        <h1>Geometry · Avant-Garde</h1>
+
+        <p class="intro">
+          The Ukrainian avant-garde played a crucial role in shaping modern abstract art.
+          Artists reduced folk ornament and spatial rhythm into pure geometry, structure and system.
+        </p>
+
+        <p>
+          Squares, lines and colour planes replaced narrative imagery.
+          Composition became a language — exploring balance, tension and movement through form.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Europeana, https://unsplash.com/photos/a-painting-of-a-colorful-abstract-design-on-a-brown-background-ZkoMlhUEreM -->
+        <img src="assets/avantgarde2.jpg"
+             alt="Abstract geometric composition inspired by Ukrainian avant-garde">
+      </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+    <section class="examples">
+
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+
+        <article class="example">
+          <!-- Image source: Unsplash, Europeana, https://unsplash.com/photos/149d9GAl7ww -->
+          <img src="assets/avantgarde3.jpg"
+               alt="Abstract composition using squares and primary colours">
+          <div class="meta">
+            <h3>Geometric Reduction</h3>
+            <p>Form simplified to essential structure.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Europeana, https://unsplash.com/photos/IvlY3iNg1KA -->
+          <img src="assets/avantgarde5.jpg"
+               alt="Avant-garde inspired composition with diagonal lines and contrast">
+          <div class="meta">
+            <h3>Dynamic Balance</h3>
+            <p>Movement created through contrast and direction.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Europeana, https://unsplash.com/photos/3u5QcBM9rSk -->
+          <img src="assets/avantgarde4.jpg"
+               alt="Modern abstract artwork inspired by early 20th century avant-garde">
+          <div class="meta">
+            <h3>Modern Influence</h3>
+            <p>Avant-garde principles applied today.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© Native Modern — Educational project</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

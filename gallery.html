@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Native Modern home">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">
+      Menu
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <div class="gallery-head">
+      <h1>Gallery</h1>
+      <p class="intro">
+        A curated visual grid connecting folk ornament and avant-garde geometry.
+        Each tile includes a caption to support accessibility and context.
+      </p>
+
+      <div class="gallery-legend" aria-hidden="true">
+        <span class="lg blue"></span><span class="lg red"></span><span class="lg yellow"></span>
+        <span class="legend-text">Colour code: heritage → form → abstraction</span>
+      </div>
+    </div>
+
+    <section class="gallery-grid" aria-label="Gallery grid">
+      
+
+      <a class="tile" href="embroidery.html" aria-label="Embroidery pattern — Folk Origins">
+        <!-- Image credit: Unsplash, Artem Kniaz, https://unsplash.com/photos/a-close-up-of-a-tie-on-a-table-k2EK1Wf-3cM --> 
+        <img src="assets/embroidery1-gallery.jpg" alt="Close-up of Ukrainian embroidery pattern with geometric stitches.">
+        <span class="cap">Embroidery · Folk Origins</span>
+      </a>
+
+      <a class="tile" href="petrykivka.html" aria-label="Petrykivka motif — Colour Tradition">
+        <!-- Image credit: Unsplash, Michał Robak, https://unsplash.com/photos/a-painting-of-a-bouquet-of-flowers-on-a-white-wall-jo7cqHrc0Kk -->
+        <img src="assets/petrykivka1-gallery.jpg" alt="Decorative floral painting inspired by Petrykivka style.">
+        <span class="cap">Petrykivka · Colour Tradition</span>
+      </a>
+
+      <a class="tile" href="avantgarde-geometry.html" aria-label="Abstract composition — Avant-Garde">
+        <!-- Image credit: Unsplash, National Gallery of Art, https://unsplash.com/photos/vXryEU72p4g -->
+        <img src="assets/avantgarde1-gallery.jpg" alt="Abstract geometric composition with bold primary colours.">
+        <span class="cap">Geometry · Avant-Garde</span>
+      </a>
+
+      <a class="tile" href="pysanky.html" aria-label="Pysanky — Symbolic Ornament">
+        <!-- Image credit: Unsplash, Tim Mossholder, https://unsplash.com/photos/a-bunch-of-colorful-painted-eggs-in-a-box-WdQwt4oZ5d4 -->
+        <img src="assets/pysanka1-gallery.jpg" alt="Traditional painted eggs with intricate ornament.">
+        <span class="cap">Pysanky · Symbolic Ornament</span>
+      </a>
+
+      <a class="tile" href="ceramics.html" aria-label="Ceramics — Regional Craft">
+        <!-- Image credit: Unsplash, Maria Kovalets, https://unsplash.com/photos/a-bunch-of-bowls-that-are-sitting-on-a-table-Yi-M87GjG2M -->
+        <img src="assets/ceramics1-gallery.jpg" alt="Handcrafted ceramic object with folk style glaze.">
+        <span class="cap">Ceramics · Regional Craft</span>
+      </a>
+
+      <a class="tile" href="modernism-structure.html" aria-label="Modernist form — Structure">
+        <!-- Image credit: Unsplash, fr0ggy5, https://unsplash.com/photos/a-painting-of-a-man-with-a-black-hat-YapZFPF8HRM -->
+        <img src="assets/modernism1-gallery.jpg" alt="Minimal modernist shapes arranged in a balanced composition.">
+        <span class="cap">Modernism · Structure</span>
+      </a>
+
+      <a class="tile" href="woodcarving.html" aria-label="Woodcarving — Rhythm">
+        <!-- Image credit: Unsplash, Eugenia Romanova, https://unsplash.com/photos/brown-wooden-tribal-carved-wall-decor-cJnwJxXABiY -->
+        <img src="assets/woodcarving1-gallery.jpg" alt="Wood carved ornament with repeating geometry.">
+        <span class="cap">Woodcarving · Rhythm</span>
+      </a>
+
+      <a class="tile" href="prymachenko.html" aria-label="Prymachenko — Imagination">
+        <!-- Image credit: Unsplash, Dimmis Vart, https://unsplash.com/photos/white-and-brown-horse-painting-eQVUSm2peDc -->
+        <img src="assets/prymachenko1-gallery.jpg" alt="Bright decorative illustration with animal forms and bold colour.">
+        <span class="cap">Prymachenko · Imagination</span>
+      </a>
+
+      <a class="tile" href="weaving.html" aria-label="Textile weaving — Visual code">
+        <!-- Image credit: Unsplash, Julia Ly, https://unsplash.com/photos/a-blanket-draped-over-a-wooden-bench-in-a-garden-U_v3EKkhuXI -->
+        <img src="assets/weaving1-gallery.jpg" alt="Textile weaving pattern shown as repeating graphic motif.">
+        <span class="cap">Weaving · Visual Code</span>
+      </a>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© Native Modern — Educational project.</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+</script>
+
+</body>
+</html>

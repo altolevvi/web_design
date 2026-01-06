@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Native Modern home">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">
+      Menu
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="kicker">Ukrainian visual heritage</p>
+
+        <h1 class="hero-title">
+        
+           Ukrainian Folk<br>
+          &amp; Modernist Art Heritage
+        </h1>
+
+        <p class="hero-lede">
+          A curated digital gallery exploring the evolution of Ukrainian art —
+          from folk traditions to the modernist movements they inspired.
+        </p>
+
+        <a class="cta" href="directions.html">
+          Explore directions <span aria-hidden="true">→</span>
+        </a>
+
+        <div class="accent-bar" aria-hidden="true">
+          <span class="r"></span><span class="b"></span><span class="y"></span>
+        </div>
+      </div>
+
+      <div class="hero-art">
+		  <!-- Image credit: Unsplash, Sung Jin Cho, https://unsplash.com/photos/a-close-up-of-a-red-and-white-fabric-with-flowers-xwWJTZ2VXO8 -->
+        <img src="assets/mainpage.jpg" alt="Abstract geometric composition inspired by the Ukrainian avant-garde.">
+      </div>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="container cards-grid">
+      <article class="card">
+        <span class="mini" aria-hidden="true"></span>
+        <h2 class="card-title">Folk Origins</h2>
+        <p class="card-text">Symbols, colour and ornament that shaped Ukraine’s national visual language.</p>
+      </article>
+
+      <article class="card">
+        <span class="mini" aria-hidden="true"></span>
+        <h2 class="card-title">Modernist Shift</h2>
+        <p class="card-text">Avant-garde artists reworked folk geometry into radical abstraction and new systems of form.</p>
+      </article>
+
+      <article class="card">
+        <span class="mini" aria-hidden="true"></span>
+        <h2 class="card-title">Cultural Continuity</h2>
+        <p class="card-text">From early modernism to contemporary reinterpretations, heritage remains active and evolving.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© Native Modern — Educational project.</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+</script>
+
+</body>
+</html>
+

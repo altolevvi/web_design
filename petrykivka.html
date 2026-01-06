@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Petrykivka</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button"
+      aria-controls="site-nav"
+      aria-expanded="false">
+      Menu
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+
+    <p class="breadcrumbs">
+      <a href="gallery.html">Gallery</a> / Petrykivka
+    </p>
+
+    <!-- HERO -->
+    <section class="detail-hero">
+
+      <div>
+        <h1>Petrykivka</h1>
+
+        <p class="intro">
+          Petrykivka is a Ukrainian decorative painting tradition known for expressive brushwork,
+          floral rhythm and bold colour. It turns everyday surfaces into a living ornament system.
+        </p>
+
+        <p>
+          The style is built on movement: layered strokes, contrasts and carefully balanced composition.
+          In Native Modern, Petrykivka represents colour as a cultural signature — emotional, symbolic and instantly recognisable.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Art Institute of Chicago, https://unsplash.com/photos/a-painting-of-red-and-white-flowers-in-a-brown-vase-rsyWcz9dreQ -->
+        <img src="assets/petrykivka2.jpg"
+             alt="Decorative floral painting inspired by Petrykivka style with bright colours">
+      </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+    <section class="examples">
+
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+
+        <article class="example">
+          <!-- Image source: Unsplash, National Gallery of Art, https://unsplash.com/photos/mt3JEEPRLt0 -->
+          <img src="assets/petrykivka3.jpg"
+               alt="Petrykivka-style floral ornament with layered brush strokes">
+          <div class="meta">
+            <h3>Floral Rhythm</h3>
+            <p>Composition built through repetition and movement.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Europeana, https://unsplash.com/photos/XIAbdXnZaFc -->
+          <img src="assets/petrykivka4.jpg"
+               alt="Decorative painting detail showing bold colour and fine brushwork">
+          <div class="meta">
+            <h3>Brushwork</h3>
+            <p>Layered strokes creating texture and flow.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, National Gallery of Art, https://unsplash.com/photos/QdINANap_F8 -->
+          <img src="assets/petrykivka5.jpg"
+               alt="Modern decorative illustration inspired by Petrykivka ornament">
+          <div class="meta">
+            <h3>Contemporary Use</h3>
+            <p>Traditional ornament adapted to modern media.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© Native Modern — Educational project</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

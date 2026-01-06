@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Embroidery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button"
+      aria-controls="site-nav"
+      aria-expanded="false">
+      Menu
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+
+    <p class="breadcrumbs">
+      <a href="gallery.html">Gallery</a> / Embroidery
+    </p>
+
+    <!-- HERO -->
+    <section class="detail-hero">
+
+      <div>
+        <h1>Embroidery</h1>
+
+        <p class="intro">
+          Ukrainian embroidery is a structured visual language built on rhythm,
+          geometry and symbolic colour. Each pattern carries cultural meaning
+          connected to protection, identity and continuity.
+        </p>
+
+        <p>
+          Traditionally passed through generations, embroidery influenced later
+          modernist abstraction by translating ornament into system and form.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Artem Kniaz, https://unsplash.com/photos/a-close-up-of-a-tie-on-a-table-k2EK1Wf-3cM -->
+        <img src="assets/embroidery1-gallery.jpg"
+             alt="Close-up of Ukrainian embroidered textile with geometric ornament">
+      </div>
+
+    </section>
+
+    <!-- EXAMPLES -->
+    <section class="examples">
+
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+
+        <article class="example">
+          <!-- Image source: Unsplash, Oli Zubenko, https://unsplash.com/photos/a-group-of-black-and-red-dresses-spFpYuPQLF0 -->
+          <img src="assets/vyshyvanka3.jpg"
+               alt="Traditional Ukrainian embroidery with red and black geometry">
+          <div class="meta">
+            <h3>Geometric Pattern</h3>
+            <p>Symmetry and repetition as structure.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Alina Belogolova, https://unsplash.com/photos/a-woman-in-a-yellow-dress-standing-in-front-of-a-yellow-wall-YwHFIltaMsQ  -->
+          <img src="assets/vyshyvanka4.jpg"
+               alt="Decorative embroidered motif with symbolic ornament">
+          <div class="meta">
+            <h3>Symbolic Ornament</h3>
+            <p>Visual codes carrying cultural meaning.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Taya Kucherova, https://unsplash.com/photos/a-woman-is-posing-for-a-picture-in-front-of-a-building-XWABKKyPp5M --> 
+          <img src="assets/vyshyvanka2.jpg"
+               alt="Modern interpretation of Ukrainian embroidery">
+          <div class="meta">
+            <h3>Modern Interpretation</h3>
+            <p>Heritage translated into contemporary form.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© Native Modern — Educational project</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

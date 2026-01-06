@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Collections</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Native Modern home">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">
+      Menu
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html" aria-current="page">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <h1>Collections</h1>
+    <p class="intro">
+      
+    </p>
+
+    <!-- Collection 1 -->
+    <section class="col-block">
+      <div class="col-visual" aria-hidden="true">
+        <div class="col-geo">
+          <span class="sq blue"></span>
+          <span class="sq yellow"></span>
+          <span class="bar red"></span>
+          <span class="dot ink"></span>
+          <span class="line black"></span>
+        </div>
+      </div>
+
+      <div class="col-text">
+        <h2>Folk Code</h2>
+        <p>
+          Ornament works as a system: repetition, symmetry and symbolic colour.
+          This collection highlights how traditional motifs become a visual “alphabet”
+          that defines identity across craft, textile and decorative art.
+        </p>
+        <p class="col-meta">Key ideas: rhythm · symbol · continuity</p>
+      </div>
+    </section>
+
+    <!-- Theme 1 -->
+    <section class="col-block col-reverse">
+      <div class="col-visual">
+        <!-- Image credit: Unsplash, Vitaliia Ponomarova, https://unsplash.com/photos/a-group-of-angel-decorations-hanging-from-a-ceiling-0ZJjm4BMBYw -->
+        <img src="assets/directions1.jpg" alt="Close-up of a folk textile pattern with geometric structure.">
+      </div>
+
+      <div class="col-text">
+        <h2>From Ornament to Form</h2>
+        <p>
+          Ukrainian modernism reduced folk geometry into structure and composition.
+          This collection focuses on contrast, balance and abstraction — where heritage becomes form.
+        </p>
+        <p class="col-meta">Key ideas: geometry · abstraction · structure</p>
+      </div>
+    </section>
+
+    <!-- Theme 2 -->
+    <section class="col-block">
+      <div class="col-visual">
+        <!-- Image credit: Unsplash, Margarita Marushevska, https://unsplash.com/photos/a-crowd-of-people-wearing-colorful-hats--ZenWHhLjAY -->
+        <img src="assets/directions2.jpg" alt="Abstract modernist composition using simple geometric shapes.">
+      </div>
+
+      <div class="col-text">
+        <h2>Modern Identity</h2>
+        <p>
+          This collection explores how Ukrainian cultural identity is constructed through visual language:
+          simplified shapes, strong colour decisions and intentional composition.
+        </p>
+        <p class="col-meta">Key ideas: identity · system · modern language</p>
+      </div>
+    </section>
+
+    <!-- Youtube video -->
+    <section class="embed-block">
+      <h2>Watch</h2>
+      <div class="rule" aria-hidden="true"></div>
+      <p class="embed-note">
+        External embed (YouTube). 
+      </p>
+
+      <div class="embed-frame">
+        <iframe
+          title="Short documentary about Ukrainian art"
+          src="https://www.youtube.com/embed/BhG0DsouU-I?si=U4kdWuFEXTCSPSNH"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <a class="cta" href="gallery.html">Explore the gallery <span aria-hidden="true">→</span></a>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© Native Modern — Educational project.</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+</script>
+
+</body>
+</html>

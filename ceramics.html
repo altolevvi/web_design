@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Ceramics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <p class="breadcrumbs"><a href="gallery.html">Gallery</a> / Ceramics</p>
+
+    <section class="detail-hero">
+      <div>
+        <h1>Ceramics</h1>
+        <p class="intro">
+          Ukrainian ceramics connect material, craft and ornament. Shape, surface and glazing choices
+          carry regional character — functional objects become cultural design.
+        </p>
+        <p>
+          In Native Modern, ceramics represent tactility and form: tradition expressed through structure,
+          proportion and pattern.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Audumbar Haldankar, https://unsplash.com/photos/a-table-topped-with-lots-of-different-colored-vases-DRzRSuiPvpQ -->
+        <img src="assets/ceramics3.jpg" alt="Handcrafted ceramic object with folk-inspired ornament">
+      </div>
+    </section>
+
+    <section class="examples">
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+        <article class="example">
+          <!-- Image source: Unsplash, Levi Meir Clancy, https://unsplash.com/photos/a-brown-vase-sitting-on-top-of-a-shelf-VFyfkKu_CsI -->
+          <img src="assets/ceramics4.jpg" alt="Traditional ceramic bowl">
+          <div class="meta">
+            <h3>Decorated Surface</h3>
+            <p>Pattern as identity on form.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Raymond Petrik, https://unsplash.com/photos/a-ceramic-vase-is-displayed-in-a-room-NAnmnSkiOEM -->
+          <img src="assets/ceramics2.jpg" alt="Ceramic object">
+          <div class="meta">
+            <h3>Geometry & Glaze</h3>
+            <p>Contrast and structure through finish.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Raymond Petrik, https://unsplash.com/photos/a-large-gray-vase-sitting-on-a-tile-floor-FoasH9QJE44 -->
+          <img src="assets/ceramics5.jpg" alt="Contemporary ceramic piece inspired by folk craft">
+          <div class="meta">
+            <h3>Contemporary Craft</h3>
+            <p>Heritage reimagined as modern object.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner"><p>© Native Modern — Educational project</p></div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Weaving</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <p class="breadcrumbs"><a href="gallery.html">Gallery</a> / Weaving</p>
+
+    <section class="detail-hero">
+      <div>
+        <h1>Weaving</h1>
+        <p class="intro">
+          Weaving turns structure into pattern. Threads create grids, rhythm and repetition,
+          producing a clear visual code across textiles and regional craft traditions.
+        </p>
+        <p>
+          In Native Modern, weaving represents system thinking: how simple rules create complex identity —
+          a direct link between folk logic and modernist design.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Juli Kosolapova, https://unsplash.com/photos/red-white-and-black-floral-textile-dWm94DekLBg -->
+        <img src="assets/weaving2.jpg" alt="Textile weaving pattern with repeating geometric structure">
+      </div>
+    </section>
+
+    <section class="examples">
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+        <article class="example">
+          <!-- Image source: Unsplash, Michaela Murphy, https://unsplash.com/photos/a-dress-with-flowers-jWRR88NPfRk -->
+          <img src="assets/weaving3.jpg" alt="Woven textile detail showing repeating bands of colour">
+          <div class="meta">
+            <h3>Colour Rhythm</h3>
+            <p>Repetition and balance through thread.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Marta Savelyeva, https://unsplash.com/photos/a-wall-with-a-bunch-of-plates-on-it-BcubxYQbc1s -->
+          <img src="assets/weaving5.jpg" alt="Close-up of woven fabric with geometric pattern">
+          <div class="meta">
+            <h3>Geometric Grid</h3>
+            <p>Structure that becomes ornament.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Taras Zaluzhnyi, https://unsplash.com/photos/a-woman-sitting-on-a-chair-next-to-a-spinning-wheel-_EPhaFWndRc -->
+          <img src="assets/weaving4.jpg" alt="Contemporary textile inspired by folk weaving traditions">
+          <div class="meta">
+            <h3>Modern Textile</h3>
+            <p>Traditional system, new application.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner"><p>© Native Modern — Educational project</p></div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

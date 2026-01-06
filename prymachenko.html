@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Maria Prymachenko</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <p class="breadcrumbs"><a href="gallery.html">Gallery</a> / Maria Prymachenko</p>
+
+    <section class="detail-hero">
+      <div>
+        <h1>Maria Prymachenko</h1>
+        <p class="intro">
+          Prymachenko’s decorative and imaginative language continues folk storytelling in modern form.
+          Bold colour and symbolic creatures create an instantly recognisable visual signature.
+        </p>
+        <p>
+          In Native Modern, this direction represents narrative and identity — tradition made contemporary
+          through clarity, rhythm and expressive colour.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Birmingham Museums Trust, https://unsplash.com/photos/a-painting-of-a-house-on-a-hill-9pOXS0ZGPDM -->
+        <img src="assets/prymachenko22.jpg" alt="Bright decorative illustration inspired by Prymachenko-style folk narrative">
+      </div>
+    </section>
+
+    <section class="examples">
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+        <article class="example">
+          <!-- Image source: Unsplash, tommao wang, https://unsplash.com/photos/a-painting-on-a-wall-of-a-deer-and-a-bird--2ncbKKBYjY -->
+          <img src="assets/prymachenko3.jpg" alt="Decorative illustration with a symbolic animal figure and bold colour">
+          <div class="meta">
+            <h3>Symbolic Creature</h3>
+            <p>Folk narrative through bold form.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Martin Martz, https://unsplash.com/photos/red-and-black-dragon-print-textile-PsTMeQYpdHM -->
+          <img src="assets/prymachenko5.jpg" alt="Decorative floral scene with saturated colours">
+          <div class="meta">
+            <h3>Decorative Rhythm</h3>
+            <p>Pattern and repetition as movement.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Martin Martz, https://unsplash.com/photos/yellow-green-and-purple-floral-textile-V_-pB544OHU -->
+          <img src="assets/prymachenko4.jpg" alt="Illustration-like artwork with simplified shapes and strong outlines">
+          <div class="meta">
+            <h3>Recognisable Language</h3>
+            <p>Simple shapes, strong identity.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner"><p>© Native Modern — Educational project</p></div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

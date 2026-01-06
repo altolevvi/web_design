@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>Native Modern — Modernism</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="mark"></span>
+      <span class="brand-text">Native Modern</span>
+    </a>
+
+    <button class="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+
+    <nav class="nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="directions.html">Directions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="collections.html">Collections</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="container">
+    <p class="breadcrumbs"><a href="gallery.html">Gallery</a> / Modernism · Structure</p>
+
+    <section class="detail-hero">
+      <div>
+        <h1>Modernism · Structure</h1>
+        <p class="intro">
+          Modernism prioritises structure over decoration. Forms are simplified, composition becomes deliberate,
+          and design decisions follow clear logic.
+        </p>
+        <p>
+          In Native Modern, this direction bridges heritage and modernity: traditional rhythm becomes layout,
+          and ornament becomes a grid of relationships.
+        </p>
+      </div>
+
+      <div class="detail-box">
+        <!-- Image source: Unsplash, Art Institute of Chicago, https://unsplash.com/photos/JiudQzuu1Co -->
+        <img src="assets/modernism2.jpg" alt="Minimal modernist composition with simple geometric forms">
+      </div>
+    </section>
+
+    <section class="examples">
+      <h2>Examples</h2>
+
+      <div class="examples-grid">
+        <article class="example">
+          <!-- Image source: Unsplash, Europeana, https://unsplash.com/photos/OxfbwzMwBEk -->
+          <img src="assets/modernism5.jpg" alt="Abstract modernist layout with balanced shapes">
+          <div class="meta">
+            <h3>Balanced Composition</h3>
+            <p>Clarity and hierarchy.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Europeana, https://unsplash.com/photos/green-and-brown-abstract-painting-_8uuTuaKpF8 -->
+          <img src="assets/modernism4.jpg" alt="Modernist design with bold negative space and simple geometry">
+          <div class="meta">
+            <h3>Negative Space</h3>
+            <p>Silence as structure.</p>
+          </div>
+        </article>
+
+        <article class="example">
+          <!-- Image source: Unsplash, Fons Heijnsbroek, https://unsplash.com/photos/a-painting-of-a-bird-on-a-red-yellow-and-blue-background-3xLO7pPsKKI -->
+          <img src="assets/modernism3.jpg" alt="Structured abstract design with clear grid-like alignment">
+          <div class="meta">
+            <h3>Grid Logic</h3>
+            <p>Systems that organise form.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-row">
+        <a href="gallery.html">← Back to Gallery</a>
+        <a href="directions.html">Explore Directions →</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner"><p>© Native Modern — Educational project</p></div>
+</footer>
+
+<script>
+  const btn = document.querySelector('.menu-btn');
+  const nav = document.querySelector('#site-nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>
